@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/LINKEDIN-PRINCE%20SHARMA-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:prince.sharma.developer@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-PRINCE.SHARMA.DEVELOPER%40GMAIL.COM-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/EMAIL-GET%20IN%20TOUCH-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 <a href="https://github.com/prince-sharma-dev?tab=repositories">
   <img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE%20WORK-1E293B?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Repositories" />
@@ -18,7 +18,7 @@
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=B.Tech+CSE+%2728+%40+Galgotias+University+%7C+Intern+%40+InternCircle;Machine+Learning+%2B+Deep+Learning+%2B+Generative+AI+%2B+LLMs;Java+%C2%B7+Python+%C2%B7+C+%C2%B7+SQL+%C2%B7+AWS+%C2%B7+Red+Hat+Linux" alt="Typing Focus Strip" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=820&lines=B.Tech+CSE+%2728+%40+Galgotias+University+%7C+Intern+%40+InternCircle;Machine+Learning+%2B+Deep+Learning+%2B+Generative+AI+%2B+LLMs;Java+%C2%B7+Python+%C2%B7+C+%C2%B7+SQL+%C2%B7+AWS+%C2%B7+Red+Hat+Linux" alt="Typing Focus Strip" />
 
 </div>
 
