@@ -1,0 +1,118 @@
+<svg width="900" height="224" viewBox="0 0 900 224" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="About and Focus Bento Cards">
+  <defs>
+    <clipPath id="aboutClip">
+      <rect x="0.5" y="0.5" width="559" height="223" rx="16" />
+    </clipPath>
+    <clipPath id="topMiniClip">
+      <rect x="574.5" y="0.5" width="325" height="104" rx="16" />
+    </clipPath>
+    <clipPath id="botMiniClip">
+      <rect x="574.5" y="119.5" width="325" height="104" rx="16" />
+    </clipPath>
+
+    <!-- About Card Moody Crimson / Indigo Mesh -->
+    <radialGradient id="crimsonMain" cx="0.62" cy="0.32" r="0.68">
+      <stop offset="0%" stop-color="#881B3E" stop-opacity="0.62" />
+      <stop offset="48%" stop-color="#4A1738" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#121216" stop-opacity="0.95" />
+    </radialGradient>
+    <radialGradient id="crimsonLeft" cx="0.15" cy="0.88" r="0.55">
+      <stop offset="0%" stop-color="#2E3629" stop-opacity="0.48" />
+      <stop offset="100%" stop-color="#111215" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="waveGrad" x1="200" y1="60" x2="560" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.03" />
+    </linearGradient>
+
+    <!-- Top Mini Card Deep Indigo / Violet Streaks -->
+    <radialGradient id="indigoAura" cx="0.52" cy="0.38" r="0.62">
+      <stop offset="0%" stop-color="#3730A3" stop-opacity="0.46" />
+      <stop offset="55%" stop-color="#171636" stop-opacity="0.68" />
+      <stop offset="100%" stop-color="#0B0C10" stop-opacity="1" />
+    </radialGradient>
+    <radialGradient id="indigoHighlight" cx="0.28" cy="0.18" r="0.45">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#0B0C10" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Bottom Mini Card Emerald / Cyan Aurora Streaks -->
+    <radialGradient id="emeraldAura" cx="0.5" cy="0.5" r="0.65">
+      <stop offset="0%" stop-color="#14532D" stop-opacity="0.42" />
+      <stop offset="55%" stop-color="#0C2220" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#0B0C0F" stop-opacity="1" />
+    </radialGradient>
+    <linearGradient id="auroraStreak" x1="574" y1="120" x2="900" y2="224" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.12" />
+      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.11" />
+    </linearGradient>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- LEFT CARD: ABOUT -->
+  <g clip-path="url(#aboutClip)">
+    <rect x="0" y="0" width="560" height="224" fill="#111216" />
+    <rect x="0" y="0" width="560" height="224" fill="url(#crimsonMain)" />
+    <rect x="0" y="0" width="560" height="224" fill="url(#crimsonLeft)" />
+
+    <!-- Subtle Abstract Stepped Terrain / Wave Ribbons -->
+    <path d="M 190 224 C 260 150, 340 165, 430 108 C 485 74, 525 58, 560 52 L 560 224 Z" fill="url(#waveGrad)" />
+    <path d="M 240 224 C 310 175, 385 180, 470 135 C 510 112, 540 100, 560 94 L 560 224 Z" fill="#F43F5E" fill-opacity="0.06" />
+    <path d="M 140 175 Q 320 130 560 165" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1" fill="none" />
+    <path d="M 180 198 Q 350 154 560 185" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1" fill="none" />
+
+    <!-- Subtle Radar Circle -->
+    <circle cx="118" cy="126" r="84" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1" />
+    <circle cx="118" cy="126" r="50" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1" />
+
+    <text x="30" y="64" class="mono" font-size="10.5" font-weight="600" fill="#B4B8C2" letter-spacing="2.4">ABOUT</text>
+    <text x="30" y="102" class="sans" font-size="25" font-weight="700" fill="#F8FAFC" letter-spacing="-0.4">Building AI systems</text>
+    <text x="30" y="132" class="sans" font-size="25" font-weight="700" fill="#F8FAFC" letter-spacing="-0.4">that matter.</text>
+    <text x="30" y="168" class="mono" font-size="12" fill="#C4B5C9">&gt; intern @ interncircle · b.tech cse '28_</text>
+  </g>
+  <rect x="0.5" y="0.5" width="559" height="223" rx="16" stroke="#2D2530" stroke-width="1" />
+
+  <!-- RIGHT TOP MINI-CARD -->
+  <g clip-path="url(#topMiniClip)">
+    <rect x="574" y="0" width="326" height="105" fill="#101118" />
+    <rect x="574" y="0" width="326" height="105" fill="url(#indigoAura)" />
+    <rect x="574" y="0" width="326" height="105" fill="url(#indigoHighlight)" />
+
+    <!-- Soft Diagonal Speed Streaks -->
+    <line x1="590" y1="105" x2="680" y2="0" stroke="#818CF8" stroke-opacity="0.08" stroke-width="18" />
+    <line x1="780" y1="105" x2="875" y2="0" stroke="#60A5FA" stroke-opacity="0.06" stroke-width="14" />
+
+    <!-- Crisp Vector Target Icon -->
+    <circle cx="737" cy="40" r="14" fill="#EF4444" fill-opacity="0.18" stroke="#F87171" stroke-width="1.8" />
+    <circle cx="737" cy="40" r="8.5" stroke="#F8FAFC" stroke-width="1.6" />
+    <circle cx="737" cy="40" r="3" fill="#EF4444" />
+    <line x1="744" y1="33" x2="752" y2="25" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" />
+
+    <text x="737" y="79" text-anchor="middle" class="sans" font-size="10.5" font-weight="600" fill="#CBD5E1" letter-spacing="2.2">ALWAYS LEARNING</text>
+  </g>
+  <rect x="574.5" y="0.5" width="325" height="104" rx="16" stroke="#282B3A" stroke-width="1" />
+
+  <!-- RIGHT BOTTOM MINI-CARD -->
+  <g clip-path="url(#botMiniClip)">
+    <rect x="574" y="119" width="326" height="105" fill="#0E1115" />
+    <rect x="574" y="119" width="326" height="105" fill="url(#emeraldAura)" />
+    <rect x="574" y="119" width="326" height="105" fill="url(#auroraStreak)" />
+
+    <!-- Subtle Vertical Aurora Curtains -->
+    <rect x="615" y="119" width="12" height="105" fill="#22C55E" fill-opacity="0.055" />
+    <rect x="642" y="119" width="6" height="105" fill="#38BDF8" fill-opacity="0.05" />
+    <rect x="815" y="119" width="14" height="105" fill="#10B981" fill-opacity="0.06" />
+    <rect x="848" y="119" width="8" height="105" fill="#A855F7" fill-opacity="0.055" />
+
+    <!-- Crisp Vector Star Icon -->
+    <path d="M 737 143 L 741.3 151.8 L 751 153.2 L 744 160 L 745.6 169.7 L 737 165.1 L 728.4 169.7 L 730 160 L 723 153.2 L 732.7 151.8 Z" fill="#F59E0B" stroke="#FBBF24" stroke-width="1.2" stroke-linejoin="round" />
+
+    <text x="737" y="196" text-anchor="middle" class="sans" font-size="10.5" font-weight="600" fill="#CBD5E1" letter-spacing="2.2">CRAFT MATTERS</text>
+  </g>
+  <rect x="574.5" y="119.5" width="325" height="104" rx="16" stroke="#24302D" stroke-width="1" />
+</svg>

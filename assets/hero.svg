@@ -1,0 +1,57 @@
+<svg width="900" height="308" viewBox="0 0 900 308" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Prince Sharma Hero Banner">
+  <defs>
+    <clipPath id="heroClip">
+      <rect x="0.5" y="0.5" width="899" height="307" rx="16" />
+    </clipPath>
+    <radialGradient id="oliveGlow" cx="0.18" cy="0.72" r="0.52">
+      <stop offset="0%" stop-color="#295232" stop-opacity="0.52" />
+      <stop offset="55%" stop-color="#1A3521" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0D0E11" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="plumGlow" cx="0.82" cy="0.28" r="0.54">
+      <stop offset="0%" stop-color="#5B213A" stop-opacity="0.48" />
+      <stop offset="55%" stop-color="#351626" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#0D0E11" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="centerAura" cx="0.5" cy="0.48" r="0.46">
+      <stop offset="0%" stop-color="#22252C" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#0D0E11" stop-opacity="0" />
+    </radialGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <!-- Base Obsidian Surface -->
+    <rect width="900" height="308" fill="#0E0F12" />
+    <rect width="900" height="308" fill="url(#oliveGlow)" />
+    <rect width="900" height="308" fill="url(#plumGlow)" />
+    <rect width="900" height="308" fill="url(#centerAura)" />
+
+    <!-- Subtle Concentric Hairline Rings -->
+    <circle cx="450" cy="154" r="108" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1" />
+    <circle cx="450" cy="154" r="168" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="1" />
+    <circle cx="450" cy="154" r="235" stroke="#FFFFFF" stroke-opacity="0.018" stroke-width="1" />
+
+    <!-- Centered Title -->
+    <text x="450" y="146" text-anchor="middle" class="sans" font-size="50" font-weight="700" fill="#F4F4F5" letter-spacing="-1.2">prince-sharma-dev</text>
+
+    <!-- Tracked Subtitle -->
+    <text x="450" y="179" text-anchor="middle" class="sans" font-size="11.5" font-weight="500" fill="#8A8F98" letter-spacing="4.6">CODE · MACHINE LEARNING · LLMS</text>
+
+    <!-- 3 Minimal Dark Glass Pills -->
+    <rect x="292" y="205" width="96" height="26" rx="7" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1" />
+    <text x="340" y="222" text-anchor="middle" class="mono" font-size="11" fill="#A1A1AA">ai &amp; ml</text>
+
+    <rect x="400" y="205" width="114" height="26" rx="7" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1" />
+    <text x="457" y="222" text-anchor="middle" class="mono" font-size="11" fill="#A1A1AA">genai &amp; llms</text>
+
+    <rect x="526" y="205" width="82" height="26" rx="7" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1" />
+    <text x="567" y="222" text-anchor="middle" class="mono" font-size="11" fill="#A1A1AA">systems</text>
+  </g>
+
+  <!-- Crisp Outer Hairline Border -->
+  <rect x="0.5" y="0.5" width="899" height="307" rx="16" stroke="#26282E" stroke-width="1" />
+</svg>
